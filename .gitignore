@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.pytest_tmp/
+.ruff_cache/
+.env
+.streamlit/secrets.toml
+.ingest_cache.json
+.DS_Store
+Thumbs.db
+
+# NOTE: data/lancedb/ is intentionally NOT ignored. The pre-built index is
+# committed so the read-only Streamlit Cloud runtime can query it.
