@@ -15,14 +15,14 @@ flowchart LR
 
 ## Progress
 
-### Week 1 — Foundation & Corpus (In Progress)
+### Week 1 — Foundation & Corpus (Completed)
 - [x] Workspace setup, dependency pinning, and Streamlit config (`.streamlit/config.toml`, `pyproject.toml`, `requirements*.txt`)
 - [x] Core config & LanceDB schema (`src/config.py`, `src/schema.py`) + Streamlit status shell (`app.py`)
 - [x] Corpus fetcher & validator (`scripts/fetch_corpus.py`, `scripts/validate_corpus.py`)
 - [x] Smoke & validator test suite (`tests/test_workspace_smoke.py`, `tests/test_validate_corpus.py` — 7 passed)
 - [x] Fetched OpenTelemetry Astronomy Shop corpus into `data/raw/` (`50` code files, `47` docs, `19` diagrams)
-- [ ] Write `>= 12` incident postmortems in `data/incidents/INC-*.md`
-- [ ] Curate `>= 30` golden evaluation Q&A pairs (`>= 10` multi-source) in `data/eval_golden.jsonl` and pass `validate_corpus.py --strict`
+- [x] Write `>= 12` incident postmortems in `data/incidents/INC-*.md`
+- [x] Curate `>= 30` golden evaluation Q&A pairs (`>= 10` multi-source) in `data/eval_golden.jsonl` and pass `validate_corpus.py --strict`
 
 ### Week 2 — Ingestion & Indexing (Scaffolded)
 - [ ] Tree-sitter AST code chunking (`src/ingest_code.py`)
